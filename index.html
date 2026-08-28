@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- All my elements for clock-->
+        <title>Digital Clock</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="page">
+            <section class="hero">
+                <div class="container">
+                    <div class="clock-card">
+                        <div class="clock-label">Live Digital Time</div>
+                        <div class="clock">
+                            <span id="hrs">00</span>
+                            <span>:</span>
+                            <span id="min">00</span>
+                            <span>:</span>
+                            <span id="sec">00</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Calendar Section -->
+            <section class="calendar-card">
+                <div class="calendar-header">
+                    <button class="nav-btn prev" type="button" aria-label="Previous month">&lt;</button>
+                    <div>
+                        <div class="calendar-title"><span class="month-year">June 2023</span></div>
+                        <div class="calendar-subtitle" id="currentDayLabel">Today is Thursday, June 30</div>
+                    </div>
+                    <button class="nav-btn next" type="button" aria-label="Next month">&gt;</button>
+                </div>
+
+                <div class="weekday-row">
+                    <span>Sun</span>
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+                </div>
+
+                <div class="days-grid"></div>
+            </section>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
